@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:mixing",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    {
+      "item": "create:blaze_cake"
+    },
+    {
+      "item": "create:blaze_cake"
+    },
+    {
+      "item": "create:blaze_cake"
+    },
+    {
+      "item": "create:blaze_cake"
+    },
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "type": "fluid_stack",
+      "amount": 2000,
+      "fluid": "minecraft:lava"
+    }
+  ],
+  "results": [
+    {
+      "id": "extendedprogression:super_fuel",
+      "count": 1
+    }
+  ]
+}

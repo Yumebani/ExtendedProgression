@@ -1,0 +1,54 @@
+{
+  "item.extendedprogression.creativity_catalyst": "Creativity Catalyst",
+  "item.extendedprogression.dense_creativity_catalyst": "Dense Creativity Catalyst",
+
+  "item.extendedprogression.nutritional_sustenance_pack": "Nutritional Sustenance Pack",
+  "item.extendedprogression.crabby_sustenance_pack": "Crabby Sustenance Pack",
+  "item.extendedprogression.ender_sustenance_pack": "Ender Sustenance Pack",
+  "item.extendedprogression.delightful_sustenance_pack": "Delightful Sustenance Pack",
+  "item.extendedprogression.miners_sustenance_pack": "Miners Sustenance Pack",
+  "item.extendedprogression.nether_sustenance_pack": "Nether Sustenance Pack",
+
+  "item.extendedprogression.layered_ultimate_control_circuit": "Layered Ultimate Control Circuit",
+  "item.extendedprogression.gravitek_control_circuit": "Gravitek Control Circuit",
+  "item.extendedprogression.dense_atomic_alloy": "Dense Atomic Alloy",
+  "item.extendedprogression.gravitek_alloy": "Gravitek Alloy",
+  "item.extendedprogression.vibrant_ingot": "Vibrant Ingot",
+  "item.extendedprogression.gravitek_plating": "Gravitek Plating",
+  "item.extendedprogression.graviton_core": "Graviton Core",
+
+  "item.extendedprogression.empty_computation_module": "Empty Computation Module",
+  "item.extendedprogression.unassembled_computation_module": "Unassembled Computation Module",
+  "item.extendedprogression.computation_module": "Computation Module",
+  "item.extendedprogression.computation_board": "Computation Board",
+  "item.extendedprogression.ultracompressed_iron_ingot": "Ultra-compressed Iron Ingot",
+  "item.extendedprogression.hyper_pneumatic_cylinder": "Hyper Pneumatic Cylinder",
+  "item.extendedprogression.atom_compressor": "Atom Compressor",
+
+  "item.extendedprogression.logic_array": "Logic Array",
+  "item.extendedprogression.logic_matrix": "Logic Matrix",
+  "item.extendedprogression.calculation_array": "Calculation Array",
+  "item.extendedprogression.calculation_matrix": "Calculation Matrix",
+  "item.extendedprogression.engineering_array": "Engineering Array",
+  "item.extendedprogression.engineering_matrix": "Engineering Matrix",
+  "item.extendedprogression.storage_tuned_singularity": "Storage-tuned Singularity",
+  "item.extendedprogression.neural_computation_block": "Neural Computation Block",
+
+  "item.extendedprogression.concurrent_array": "Concurrent Array",
+  "item.extendedprogression.concurrent_matrix": "Concurrent Matrix",
+
+  "item.extendedprogression.digital_mechanism": "Digital Mechanism",
+  "item.extendedprogression.incomplete_digital_mechanism": "Incomplete Digital Mechanism",
+  "item.extendedprogression.inventive_alloy": "Inventive Alloy",
+  "item.extendedprogression.super_fuel": "Super Fuel",
+  "item.extendedprogression.inventive_mechanism": "Inventive Mechanism",
+
+  "item.extendedprogression.twilight_fragment": "Twilight Fragment",
+  "item.extendedprogression.aether_fragment": "Aether Fragment",
+
+  "block.extendedprogression.extended_crafter": "Extended Crafter",
+
+  "jei.extendedprogression.shapeless_extended_craft": "Shapeless Extended Craft",
+
+  "creativetab.extended_progression": "Extended Progression"
+}
